@@ -1,5 +1,10 @@
 # Barber Salon Booking & AI Chatbot Assistant
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+
+
 Multi-interface salon booking assistant combining a **FastAPI** backend (`endpoints1.py`), **Streamlit** web UI (`app1.py`), **LangChain + Gemini/OpenAI** conversational logic (`chatbot1.py`), and **Supabase** integration (`supabaseClients.js`).
 
 ## Project Structure
